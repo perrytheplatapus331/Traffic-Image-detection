@@ -1,0 +1,7 @@
+track_id,vehicle_class,frame_number,timestamp_seconds,crop_image_path,full_frame_path
+21,car,61,2.03,violations/crops/car_21_frame_61.jpg,violations/full_frames/full_frame_21_frame_61.jpg
+21,car,61,2.03,violations/crops/car_21_frame_61.jpg,violations/full_frames/full_frame_21_frame_61.jpg,violations/clips/clip_21_frame_61.mp4
+21,car,61,2.03,violations/crops/car_21_frame_61.jpg,violations/full_frames/full_frame_21_frame_61.jpg,violations/clips/clip_21_frame_61.mp4
+21,car,61,2.03,violations/crops/car_21_frame_61.jpg,violations/full_frames/full_frame_21_frame_61.jpg,violations/clips/clip_21_frame_61.mp4
+21,car,61,2.03,violations/crops/car_21_frame_61.jpg,violations/full_frames/full_frame_21_frame_61.jpg,violations/clips/clip_21_frame_61.mp4
+21,car,61,2.03,violations/crops/car_21_frame_61.jpg,violations/full_frames/full_frame_21_frame_61.jpg,violations/clips/clip_21_frame_61.mp4
